@@ -1,0 +1,44 @@
+name: FNO Live Paper Bot (Upstox)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Run mode"
+        required: true
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - exits_only
+          - scan_only
+  # Optional: uncomment below only if you ever want automated hourly exit checks
+  # schedule:
+  #   - cron: "47 4,5,6,7,8,9 * * 1-5"  # 10:17 to 15:17 IST (offset from 10-min launchd)
+
+jobs:
+  run-paper-bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install --upgrade pip
+          pip install requests pandas numpy gspread google-auth
+
+      - name: Run live paper bot
+        env:
+          UPSTOX_ANALYTICS_TOKEN: ${{ secrets.UPSTOX_ANALYTICS_TOKEN }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GSHEET_ID: ${{ secrets.GSHEET_ID }}
+          BOT_MODE: ${{ github.event.inputs.mode || 'auto' }}
+        run: |
+          python live_paper_bot.py
