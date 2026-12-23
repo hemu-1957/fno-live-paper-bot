@@ -43,8 +43,19 @@ INDEX_UNIVERSE = {
 STOCK_UNIVERSE = {
     "RELIANCE": {"key": "NSE_EQ|INE002A01018", "lot_size": 500},
     "ICICIBANK": {"key": "NSE_EQ|INE090A01021", "lot_size": 700},
-    "INFY": {"key": "NSE_EQ|INE009A01021", "lot_size": 400},
-    "COFORGE": {"key": "NSE_EQ|INE591G01025", "lot_size": 150},
+    "INFY": {"key": "NSE_EQ|INE009A01021", "lot_size": 500},
+    "COFORGE": {"key": "NSE_EQ|INE591G01025", "lot_size": 475},
+    "HDFCBANK": {"key": "NSE_EQ|INE040A01034", "lot_size": 650},
+    "TCS": {"key": "NSE_EQ|INE467B01029", "lot_size": 250},
+    "SBIN": {"key": "NSE_EQ|INE062A01020", "lot_size": 750},
+    "AXISBANK": {"key": "NSE_EQ|INE238A01034", "lot_size": 625},
+    "KOTAKBANK": {"key": "NSE_EQ|INE237A01036", "lot_size": 2000},
+    "BHARTIARTL": {"key": "NSE_EQ|INE397D01024", "lot_size": 475},
+    "LT": {"key": "NSE_EQ|INE018A01030", "lot_size": 175},
+    "ITC": {"key": "NSE_EQ|INE154A01025", "lot_size": 1975},
+    "BAJFINANCE": {"key": "NSE_EQ|INE296A01032", "lot_size": 750},
+    "SUNPHARMA": {"key": "NSE_EQ|INE044A01036", "lot_size": 350},
+    "TITAN": {"key": "NSE_EQ|INE280A01028", "lot_size": 175},
 }
 
 LEDGER_COLUMNS = [
