@@ -30,7 +30,7 @@ TARGET_CREDIT_PCT = 0.50      # Close when profit >= 50% of entry credit
 STOP_LOSS_CREDIT_MULT = 1.00  # Close when loss >= 1.0x entry credit
 MAX_HOLD_TRADING_DAYS = 7
 MAX_OPEN_INDEX_PER_SYMBOL = 1
-MAX_OPEN_STOCKS_TOTAL = 4
+MAX_OPEN_STOCKS_TOTAL = 8
 STOCK_MAX_BID_ASK_SPREAD_PCT = 8.0  # Skip illiquid stock option legs
 
 # Upstox Instrument Keys
